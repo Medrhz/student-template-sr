@@ -1,0 +1,91 @@
+body{
+    background: black;
+    
+   
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    
+    padding: 30px;
+    color: white;
+
+    
+    margin: 0;
+    flex-direction: column;
+     min-height: 100vh;
+   
+   
+}
+.page{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+.c1{
+    padding: 20px;
+    width: 180px;
+    height: 100px;
+}
+.c2{
+     padding: 20px;
+    width: 150px;
+    height: 100px;
+
+}
+.c3{ padding: 20px;
+    width: 150px;
+    height: 100px;
+
+}
+.c4{ padding: 20px;
+    width: 150px;
+    height: 100px;
+    margin:15px ;
+
+}
+.my-form label,
+.my-form input,.my-form textarea {
+    display: block;
+    margin-bottom: 15px;
+    background-color:rgb(66, 66, 66) ;
+    color: white;
+    border: 1px;
+    border-radius: 60cap;
+    height: 6vh;
+    width: 25vh ;
+
+}
+button{
+    border: 1px;
+    background: greenyellow;
+    margin-top: 10px;
+    padding: 10px, 18px;
+    border-radius: 60cap;
+    color: white;
+    height: 5vh;
+   
+    
+
+}
+footer {
+    background:rgb(70, 70, 70);
+    color:white;
+    padding: 12px;
+    text-align: center;
+    margin-top: auto;
+    
+    
+}
+.social a {
+    color: rgb(15, 15, 15);
+    background: #fcf7f7;
+    padding: 10px;
+    border-radius: 50%;
+    margin-right: 10px;
+    font-size: 10px;
+    text-decoration: none;
+}
+
+.social a:hover {
+    background: #555;
+}
